@@ -1,8 +1,24 @@
+<div align="center">
+
 # Plaza del Sol
 
-Maqueta de un centro comercial iluminado con energía solar. Las luces se encienden solo cuando el sensor detecta movimiento.
+**Centro comercial a escala, iluminado con energía solar**
+
+[Modelo y maqueta](#del-modelo-a-la-maqueta) · [Time-lapse](#time-lapse-del-modelado) · [Sistema eléctrico](#sistema-eléctrico)
+
+</div>
 
 ![Modelo 3D del centro comercial](modelo.jpg)
+
+| Ficha | |
+|---|---|
+| **Energía** | Panel solar de 5 V |
+| **Iluminación** | 8 LED con sensor de movimiento |
+| **Modelo** | SketchUp |
+| **Equipo** | Cinco integrantes, tercer semestre |
+| **Fecha** | Octubre de 2026 |
+
+Las luces se encienden solo cuando el sensor detecta movimiento.
 
 ## Del modelo a la maqueta
 
@@ -32,3 +48,11 @@ El panel y el sensor se reutilizaron de una lámpara solar desarmada.
 ---
 
 Proyecto de equipo de cinco integrantes, tercer semestre de Fuentes Alternas de Energía, octubre de 2026. Los nombres de tiendas son solo ambientación y pertenecen a sus dueños.
+
+---
+
+<div align="center">
+
+[Ingeniería](../README.md) · [Portafolio](https://github.com/ortizsirandacristopher-source/ortizsirandacristopher-source)
+
+</div>
