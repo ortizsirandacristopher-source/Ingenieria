@@ -12,6 +12,12 @@ Maqueta de un centro comercial iluminado con energía solar. Las luces se encien
 | **Maqueta terminada** | **Vista de los locales** |
 | <img src="maqueta.jpg" width="300" alt="Maqueta física del centro comercial"> | <img src="maqueta-frente.jpg" width="400" alt="Locales de la maqueta física con árboles"> |
 
+## Time-lapse del modelado
+
+<a href="timelapse-plaza-del-sol.mp4"><img src="timelapse-plaza-del-sol.webp" width="640" alt="Time-lapse del modelado del centro comercial en SketchUp"></a>
+
+[Ver el video completo (4 min 16 s)](timelapse-plaza-del-sol.mp4)
+
 ## Sistema eléctrico
 
 | Componente | Característica |
